@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5831ae6783fabe5054dec5a6feaad30e" extends="task" label="Device Management" max_length="40" name="x_1889672_device_0_device_management" type="collection"/>
+</database>
